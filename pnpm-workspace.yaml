@@ -1,0 +1,12 @@
+shellEmulator: true
+
+trustPolicy: no-downgrade
+
+packages: []
+
+onlyBuiltDependencies:
+  - esbuild
+  - simple-git-hooks
+
+allowBuilds:
+  simple-git-hooks: true
